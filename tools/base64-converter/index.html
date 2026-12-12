@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Base64 Converter | AllToolZone</title><meta name="description" content="Encode or decode text instantly."><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Base64 Encoder and Decoder – Online Text Converter | AllToolZone</title><meta name="description" content="Encode text to Base64 or decode a Base64 string and copy the result."><style>
     :root {
       --ink: #172033;
       --muted: #667085;
@@ -155,7 +155,7 @@ body{background:#f6f7fb}.standalone{max-width:850px;margin:auto;padding:24px 16p
       <div class="field" style="margin-top:16px"><label for="baseOutput">Result</label><textarea id="baseOutput" readonly placeholder="Your result will appear here..."></textarea></div>
       <div class="actions"><button class="btn secondary" id="copyBase">Copy result</button></div>
       <p class="notice">Base64 is an encoding format, not encryption. Do not use it to protect confidential information.</p>
-    </section><aside><h2>How to use</h2><p>Encode or decode text instantly. Enter the requested values and use the tool controls to get your result.</p><h2>Privacy</h2><p>Input is processed in your browser.</p></aside><p>AllToolZone · Test preview</p></main><script>const $=id=>document.getElementById(id);
+    </section><aside><h2>How to use</h2><p>Enter text or a Base64 string, choose Encode or Decode, then copy the result.</p><h2>Privacy</h2><p>Input is processed in your browser.</p></aside><p>AllToolZone · Test preview</p><section style="margin-top:20px"><h2>Frequently asked questions</h2><h3>Is Base64 encryption?</h3><p>No. Base64 is reversible encoding and does not protect confidential information.</p><p><a href="/">Explore all tools</a> · <a href="/privacy/">Privacy Policy</a></p></section></main><script>const $=id=>document.getElementById(id);
 // Base64 Unicode-safe conversion
   $("encodeBase").addEventListener("click", () => {
     try { $("baseOutput").value=btoa(unescape(encodeURIComponent($("baseInput").value))); }
