@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>URL Slug Generator | AllToolZone</title><meta name="description" content="Turn titles into clean URL-friendly slugs."><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>URL Slug Generator – Create URL-Friendly Slugs | AllToolZone</title><meta name="description" content="Turn page titles and headings into readable URL-friendly slugs."><style>
     :root {
       --ink: #172033;
       --muted: #667085;
@@ -153,7 +153,7 @@ body{background:#f6f7fb}.standalone{max-width:850px;margin:auto;padding:24px 16p
       <div class="field"><label for="slugInput">Article title</label><input id="slugInput" placeholder="How to Build a Better Website in 2026"></div>
       <div class="field" style="margin-top:16px"><label for="slugOutput">Generated slug</label><input id="slugOutput" readonly></div>
       <div class="actions"><button class="btn" id="makeSlug">Generate slug</button><button class="btn secondary" id="copySlug">Copy slug</button></div>
-    </section><aside><h2>How to use</h2><p>Turn titles into clean URL-friendly slugs. Enter the requested values and use the tool controls to get your result.</p><h2>Privacy</h2><p>Input is processed in your browser.</p></aside><p>AllToolZone · Test preview</p></main><script>const $=id=>document.getElementById(id);
+    </section><aside><h2>How to use</h2><p>Enter a page title, select Generate slug, then copy the result.</p><h2>Privacy</h2><p>Input is processed in your browser.</p></aside><p>AllToolZone · Test preview</p><section style="margin-top:20px"><h2>Frequently asked questions</h2><h3>Does generating a slug change my website URL?</h3><p>No. Copy the generated slug into your website or publishing system yourself.</p><p><a href="/">Explore all tools</a> · <a href="/privacy/">Privacy Policy</a></p></section></main><script>const $=id=>document.getElementById(id);
 // Slug generator
   function makeSlug() {
     const slug=$("slugInput").value.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
