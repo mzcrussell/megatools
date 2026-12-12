@@ -8,3 +8,8 @@ Verified published model-card declarations:
 These permissive declarations generally allow commercial use subject to their terms. This is not complete legal clearance. Verify exact revisions, runtime dependencies, voice-specific Piper and Indic model rights, MODNet export and notices before enabling the upgraded AI tools in production.
 
 Launch gates: upload original branding binaries; verify all assets and links; review policies; test all tools; resolve AI dependencies and licenses; publish sitemap and remove noindex only on approved production pages. Keep main unchanged until approval.
+
+## Additional upstream evidence
+- MODNet WebNN model card declares Apache-2.0: https://huggingface.co/onnx-community/modnet-webnn . Exact deployed artifact and notices still need matching.
+- Indic Tiny TTS Bengali model card explicitly permits commercial use of acoustic weights under CC BY 4.0 with credit to Sulabh Katiyar and AI4Bharat Rasa: https://huggingface.co/sulabhkatiyar/indic-tiny-tts-bengali . Vocos weights MIT; core code MIT; romanised tables CC BY-SA 4.0. Retain upstream LICENSE.md and third-party notices; match the actual deployed revision and browser runtime before clearance.
+- Actual V8.0 Indic entry point delegates to ../ai-voice-v2/static/worker.js; inspect that worker and model manifest next. Piper voice-specific clearance remains open.
