@@ -154,4 +154,4 @@ body{background:#f6f7fb}.standalone{max-width:850px;margin:auto;padding:24px 16p
 // Barcode generation
   byId("makeBarcode").addEventListener("click",()=>{try{if(!window.JsBarcode)throw Error("Barcode library did not load.");JsBarcode("#barcodeSvg",byId("barcodeValue").value,{format:byId("barcodeFormat").value,lineColor:"#111827",background:"#ffffff",width:2,height:90,displayValue:true,margin:12});byId("barcodeStatus").textContent="Barcode generated. Scan-test before use.";}catch(e){byId("barcodeStatus").textContent=e.message}});
   byId("downloadBarcode").addEventListener("click",()=>{const svg=byId("barcodeSvg");if(!svg.innerHTML){byId("barcodeStatus").textContent="Generate a barcode first.";return;}downloadBlob(new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml"}),"barcode.svg")});
-  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer></body></html>
+  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script></body></html>
