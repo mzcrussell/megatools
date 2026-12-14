@@ -154,4 +154,4 @@ body{background:#f6f7fb}.standalone{max-width:850px;margin:auto;padding:24px 16p
   $("decodeUrl").addEventListener("click",()=>{try{$("urlOutput").value=decodeURIComponent($("urlInput").value);}catch{alert("Invalid encoded URL text.");}});
   $("copyUrl").addEventListener("click",async()=>{if(!$("urlOutput").value)return alert("There is no result to copy.");try{await navigator.clipboard.writeText($("urlOutput").value);alert("Copied.");}catch{alert("Clipboard unavailable.");}});
 
-  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer></body></html>
+  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script></body></html>
