@@ -157,4 +157,5 @@ body{background:#f6f7fb}.standalone{max-width:850px;margin:auto;padding:24px 16p
   $("typingInput").addEventListener("input",()=>{typingStats();if($("typingInput").value.length>=typingSample.length&&typingRunning)finishTyping();});
   $("resetTyping").addEventListener("click",()=>{clearInterval(typingTimer);typingTimer=null;typingRunning=false;typingElapsedSec=60;$("typingInput").value="";$("typingInput").disabled=true;$("typingTime").textContent="60";$("typingWpm").textContent="0";$("typingAccuracy").textContent="100%";$("typingChars").textContent="0";$("startTyping").textContent="Start test";});
 
-  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script></body></html>
+  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script><script src="/assets/analytics-consent.js" defer></script>
+</body></html>

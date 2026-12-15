@@ -154,4 +154,5 @@ body{background:#f6f7fb}.standalone{max-width:850px;margin:auto;padding:24px 16p
   $("vatAdd").addEventListener("click",()=>{const v=vatInputs();if(!v)return alert("Enter valid non-negative amount and VAT rate.");const tax=v.amount*v.rate/100;$("vatResult").textContent=`VAT: ${tax.toFixed(2)} · Total including VAT: ${(v.amount+tax).toFixed(2)}`;});
   $("vatRemove").addEventListener("click",()=>{const v=vatInputs();if(!v)return alert("Enter valid non-negative amount and VAT rate.");if(v.rate===0)return $("vatResult").textContent=`VAT: 0.00 · Price before VAT: ${v.amount.toFixed(2)}`;const base=v.amount/(1+v.rate/100),tax=v.amount-base;$("vatResult").textContent=`Price before VAT: ${base.toFixed(2)} · Included VAT: ${tax.toFixed(2)}`;});
 
-  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script></body></html>
+  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script><script src="/assets/analytics-consent.js" defer></script>
+</body></html>
