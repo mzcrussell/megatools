@@ -152,4 +152,5 @@ body{background:#f6f7fb}.standalone{max-width:850px;margin:auto;padding:24px 16p
 // Local password strength estimate
   byId("strengthInput").addEventListener("input",()=>{const p=byId("strengthInput").value;let pool=0;if(/[a-z]/.test(p))pool+=26;if(/[A-Z]/.test(p))pool+=26;if(/[0-9]/.test(p))pool+=10;if(/[^A-Za-z0-9]/.test(p))pool+=32;const entropy=p.length&&pool? p.length*Math.log2(pool):0;let label=entropy<28?"Very weak":entropy<36?"Weak":entropy<60?"Fair":entropy<80?"Strong":"Very strong";byId("strengthResult").innerHTML="<strong>"+label+"</strong><br>Estimated entropy: "+Math.round(entropy)+" bits<br>Length: "+p.length+" characters"+(p.length<12?"<br>Tip: use at least 12–16 characters and avoid predictable words.":"<br>Use a unique password for every account.");});
   
-  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script></body></html>
+  </script><footer class="atz-footer">AllToolZone · Smart Tools. Simple Solutions.</footer><script src="/assets/social-share.js" defer></script><script src="/assets/analytics-consent.js" defer></script>
+</body></html>
